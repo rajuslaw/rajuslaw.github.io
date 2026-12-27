@@ -97,9 +97,9 @@
 }
 
 .case-section.case-dark {
-  background: #111;
-  color: #f4f4ef;
-  border-bottom-color: #252525;
+  background: #f1f3f5;
+  color: #16181d;
+  border-bottom-color: #e1e4e8;
 }
 
 .case-section.case-light {
@@ -141,7 +141,7 @@
 }
 
 .case-dark .case-content > p {
-  color: #bdbdb7;
+  color: #59616c;
 }
 
 .callout {
@@ -158,12 +158,12 @@
 }
 
 .dark-callout {
-  background: #1c1c1c;
-  border-left-color: #ddd;
+  background: #fff;
+  border-left-color: #c7ccd3;
 }
 
 .dark-callout p {
-  color: #bdbdb7;
+  color: #59616c;
 }
 
 .section-title {
@@ -184,8 +184,8 @@
 .agent-node {
   min-height: 145px;
   padding: 22px;
-  border: 1px solid #343434;
-  background: #181818;
+  border: 1px solid #e1e4e8;
+  background: #fff;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -193,7 +193,7 @@
 }
 
 .agent-node span {
-  color: #888;
+  color: #68717d;
   font-size: 11px;
 }
 
@@ -202,13 +202,13 @@
 }
 
 .agent-node small {
-  color: #999;
+  color: #59616c;
   line-height: 1.4;
 }
 
 .agent-arrow {
   align-self: center;
-  color: #777;
+  color: #68717d;
   text-align: center;
   font-size: 19px;
 }
@@ -216,13 +216,13 @@
 .system-map {
   margin-top: 22px;
   padding: 25px;
-  border: 1px solid #303030;
-  background: #171717;
+  border: 1px solid #e1e4e8;
+  background: #f8f9fb;
 }
 
 .system-map-title {
   margin-bottom: 18px;
-  color: #999;
+  color: #68717d;
   text-transform: uppercase;
   letter-spacing: .1em;
   font-size: 10px;
@@ -236,8 +236,8 @@
 
 .system-grid div {
   padding: 18px;
-  border: 1px solid #2d2d2d;
-  background: #1d1d1d;
+  border: 1px solid #e1e4e8;
+  background: #fff;
 }
 
 .system-grid strong,
@@ -250,14 +250,14 @@
 }
 
 .system-grid span {
-  color: #999;
+  color: #59616c;
   font-size: 12px;
 }
 
 .dark-note {
   max-width: 800px;
   margin: 25px 0 0;
-  color: #8f8f89;
+  color: #59616c;
   line-height: 1.65;
   font-size: 14px;
 }
@@ -371,8 +371,8 @@
 .agent-principles div {
   min-height: 120px;
   padding: 22px;
-  background: #191919;
-  border: 1px solid #303030;
+  background: #fff;
+  border: 1px solid #e1e4e8;
 }
 
 .agent-principles strong,
@@ -385,7 +385,7 @@
 }
 
 .agent-principles span {
-  color: #999;
+  color: #59616c;
   line-height: 1.5;
   font-size: 12px;
 }
@@ -416,8 +416,8 @@
 }
 
 .role-section {
-  background: #171717;
-  color: #f4f4ef;
+  background: #f1f3f5;
+  color: #16181d;
   border-bottom: 0;
 }
 
@@ -442,7 +442,7 @@
 
 .role-copy > p {
   margin: 0 0 30px;
-  color: #bbb;
+  color: #59616c;
   font-size: 18px;
   line-height: 1.7;
 }
@@ -454,9 +454,9 @@
 }
 
 .stack span {
-  background: #202020;
-  border-color: #383838;
-  color: #bbb;
+  background: #fff;
+  border-color: #e1e4e8;
+  color: #59616c;
 }
 
 @media (max-width: 1050px) {

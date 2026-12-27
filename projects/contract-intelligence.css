@@ -51,7 +51,7 @@
 
     margin-top: 30px;
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 20px;
 
@@ -76,7 +76,7 @@
 
     padding: 6px 10px;
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 11px;
 }
@@ -92,7 +92,7 @@
 
     background: rgba(114,230,165,.05);
 
-    color: #929aa7;
+    color: #59616c;
 
     font-size: 13px;
 }
@@ -107,7 +107,7 @@
 }
 
 .case-dark {
-    background: #0d0f13;
+    background: #f1f3f5;
 }
 
 .case-grid {
@@ -125,7 +125,7 @@
 .case-number {
     display: block;
 
-    color: #555c67;
+    color: #68717d;
 
     font-family:
         "SFMono-Regular",
@@ -152,7 +152,7 @@
 }
 
 .case-content > p {
-    color: #adb4bf;
+    color: #59616c;
 
     font-size: 17px;
 
@@ -217,7 +217,7 @@
 .system-list p {
     margin-top: 6px;
 
-    color: #858d99;
+    color: #59616c;
 
     font-size: 13px;
 }
@@ -234,7 +234,7 @@
 
     border: 1px solid var(--border);
 
-    background: #11141a;
+    background: #f8f9fb;
 
     border-radius: 7px;
 }
@@ -248,7 +248,7 @@
 .highlight p {
     margin-top: 10px;
 
-    color: #aeb5c0;
+    color: #59616c;
 
     line-height: 1.7;
 }
@@ -269,9 +269,9 @@
 .question-list div {
     padding: 16px 20px;
 
-    border-left: 2px solid #3b414c;
+    border-left: 2px solid #c7ccd3;
 
-    color: #9ea6b2;
+    color: #59616c;
 
     font-size: 14px;
 
@@ -288,7 +288,7 @@
 
     padding: 25px;
 
-    background: #080a0e;
+    background: #f8f9fb;
 
     border: 1px solid var(--border);
 
@@ -324,7 +324,7 @@
 .engineering-list article {
     padding: 25px;
 
-    background: #0d0f13;
+    background: #ffffff;
 }
 
 .engineering-list span,
@@ -350,7 +350,7 @@
 .pipeline-steps p {
     margin-top: 8px;
 
-    color: #8f97a3;
+    color: #59616c;
 
     font-size: 13px;
 
@@ -360,7 +360,7 @@
 .technical-note {
     margin-top: 25px;
 
-    color: #858d98;
+    color: #59616c;
 
     font-size: 13px;
 }
@@ -409,7 +409,7 @@
 .scaling-grid span {
     display: block;
 
-    color: #68717e;
+    color: #68717d;
 
     font-size: 10px;
 
@@ -447,7 +447,7 @@
 
     border-bottom: 1px solid var(--border);
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 13px;
 }
@@ -457,9 +457,9 @@
 }
 
 .failure-header {
-    background: #151820;
+    background: #f1f3f5;
 
-    color: #68717e;
+    color: #68717d;
 
     font-size: 10px;
 
@@ -509,7 +509,7 @@
 }
 
 .tradeoff-list p {
-    color: #858d99;
+    color: #59616c;
 
     font-size: 13px;
 
@@ -537,7 +537,7 @@
 .scaling-grid > div {
     padding: 30px;
 
-    background: #0d0f13;
+    background: #ffffff;
 }
 
 .scaling-grid strong {
@@ -551,7 +551,7 @@
 .scaling-grid p {
     margin-top: 8px;
 
-    color: #858d99;
+    color: #59616c;
 
     font-size: 13px;
 }
@@ -576,7 +576,7 @@
 
     border-bottom: 1px solid var(--border);
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 15px;
 }

@@ -3,18 +3,18 @@
 ========================================= */
 
 :root {
-    --bg: #08090b;
-    --bg-soft: #101216;
-    --bg-light: #f4f5f7;
+    --bg: #ffffff;
+    --bg-soft: #f8f9fb;
+    --bg-light: #f1f3f5;
 
-    --text: #f2f3f5;
+    --text: #17191c;
     --text-dark: #16181d;
-    --muted: #9ca3af;
+    --muted: #616874;
 
-    --border: #272a31;
+    --border: #e1e4e8;
     --border-light: #dedfe3;
 
-    --accent: #72e6a5;
+    --accent: #167347;
     --accent-dark: #1f9d5a;
 
     --max-width: 1180px;
@@ -69,7 +69,7 @@ a {
     top: 0;
     z-index: 100;
 
-    background: rgba(8, 9, 11, 0.88);
+    background: rgba(255, 255, 255, 0.92);
 
     backdrop-filter: blur(16px);
 
@@ -128,7 +128,7 @@ nav a:hover {
 
 .github-link:hover {
     background: var(--bg-soft);
-    border-color: #41454e;
+    border-color: #b9c0c9;
 }
 
 
@@ -191,7 +191,7 @@ nav a:hover {
 
     max-width: 690px;
 
-    color: #b6bcc7;
+    color: #535b66;
 
     font-size: 17px;
 
@@ -263,7 +263,7 @@ nav a:hover {
 
     border-radius: 5px;
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 12px;
 }
@@ -274,7 +274,7 @@ nav a:hover {
 ========================================= */
 
 .hero-card {
-    background: #0d1015;
+    background: #f1f3f5;
 
     border: 1px solid var(--border);
 
@@ -283,7 +283,7 @@ nav a:hover {
     overflow: hidden;
 
     box-shadow:
-        0 25px 80px rgba(0, 0, 0, 0.35);
+        0 25px 80px rgba(0, 0, 0, 0.08);
 }
 
 .terminal-header {
@@ -306,7 +306,7 @@ nav a:hover {
 
     border-radius: 50%;
 
-    background: #454a54;
+    background: #c7ccd3;
 }
 
 .terminal-body {
@@ -332,7 +332,7 @@ nav a:hover {
 }
 
 .terminal-green {
-    color: var(--accent);
+    color: var(--accent-dark);
 }
 
 
@@ -345,7 +345,8 @@ nav a:hover {
 }
 
 .section-dark {
-    background: #0d0f13;
+    background: var(--bg-light);
+    color: var(--text-dark);
 }
 
 .section-light {
@@ -365,7 +366,7 @@ nav a:hover {
 }
 
 .section-number {
-    color: #555b66;
+    color: #68717d;
 
     font-family:
         "SFMono-Regular",
@@ -454,7 +455,7 @@ nav a:hover {
 }
 
 .project-number {
-    color: #606773;
+    color: #68717d;
 
     font-family:
         "SFMono-Regular",
@@ -485,7 +486,7 @@ nav a:hover {
 
     max-width: 720px;
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 15px;
 }
@@ -507,7 +508,7 @@ nav a:hover {
 
     border-radius: 4px;
 
-    color: #9ea6b2;
+    color: #59616c;
 
     font-size: 11px;
 }
@@ -555,7 +556,7 @@ nav a:hover {
 }
 
 .principle span {
-    color: #5f6671;
+    color: #68717d;
 
     font-family:
         "SFMono-Regular",
@@ -576,7 +577,7 @@ nav a:hover {
 .principle p {
     margin-top: 10px;
 
-    color: #949ba7;
+    color: #59616c;
 
     font-size: 14px;
 }
@@ -617,7 +618,7 @@ nav a:hover {
 .about-content p {
     margin-bottom: 22px;
 
-    color: #aeb5c0;
+    color: #59616c;
 
     font-size: 17px;
 
@@ -683,7 +684,7 @@ nav a:hover {
 .contact {
     padding: 110px 0;
 
-    background: var(--accent);
+    background: #e6f5eb;
 
     color: #07120c;
 }
@@ -742,9 +743,9 @@ nav a:hover {
 ========================================= */
 
 footer {
-    background: #050607;
+    background: #f1f3f5;
 
-    color: #747b86;
+    color: #59616c;
 
     padding: 25px 0;
 }

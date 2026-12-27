@@ -617,49 +617,17 @@
 
         <span class="visitor-counter">
             Unique visitors:
-            <span id="visitor-count" aria-live="polite">Loading...</span>
+            <img
+                src="https://hits.dwyl.com/rajuslaw/rajuslaw.github.io.svg?style=flat-square"
+                alt="Unique visitor count"
+                width="90"
+                height="20"
+            >
         </span>
 
     </div>
 
 </footer>
-
-<script>
-    const visitorCount = document.getElementById("visitor-count");
-    const visitorStorageKey = "rajuslaw.github.io-visitor-counted";
-    const visitorCounterUrl =
-        "https://api.counterapi.dev/v1/rajuslaw-github-io/unique-visitors";
-
-    async function updateVisitorCount() {
-        try {
-            const alreadyCounted =
-                localStorage.getItem(visitorStorageKey) === "true";
-            const action = alreadyCounted ? "get" : "up";
-            const response = await fetch(`${visitorCounterUrl}/${action}`);
-
-            if (!response.ok) {
-                throw new Error(`Counter API returned ${response.status}`);
-            }
-
-            const result = await response.json();
-
-            if (!Number.isSafeInteger(result.count) || result.count < 0) {
-                throw new Error("Counter API returned an invalid count");
-            }
-
-            if (!alreadyCounted) {
-                localStorage.setItem(visitorStorageKey, "true");
-            }
-
-            visitorCount.textContent = result.count.toLocaleString();
-        } catch (error) {
-            console.error("Unable to load the unique visitor count.", error);
-            visitorCount.textContent = "Unavailable";
-        }
-    }
-
-    updateVisitorCount();
-</script>
 
 </body>
 </html>
