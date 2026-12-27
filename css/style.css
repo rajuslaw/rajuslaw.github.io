@@ -759,6 +759,10 @@ footer {
     font-size: 12px;
 }
 
+.visitor-counter {
+    text-align: right;
+}
+
 
 /* =========================================
    RESPONSIVE
